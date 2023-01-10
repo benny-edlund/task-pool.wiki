@@ -1,0 +1,1 @@
+[Coverage](https://github.com/benny-edlund/task-pool/blob/coverage/misc/docs/coverage.html)
